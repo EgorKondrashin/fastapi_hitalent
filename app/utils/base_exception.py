@@ -1,0 +1,2 @@
+class TaskManagerException(Exception):
+    pass
