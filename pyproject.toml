@@ -1,9 +1,16 @@
 [project]
-name = "tasks-yougile1"
+name = "fastapi-hitalent"
 version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "asyncpg>=0.30.0",
+    "fastapi>=0.116.1",
+    "pydantic-settings>=2.11.0",
+    "pydantic[email]>=2.9.2",
+    "sqlalchemy>=2.0.44",
+    "uvicorn>=0.38.0",
+]
 
 [dependency-groups]
 dev = [
@@ -14,6 +21,11 @@ lint = [
     "mypy>=1.15.0",
     "ruff>=0.11.6",
 ]
+
+migration = [
+    "alembic>=1.17.1",
+]
+
 security = [
     "bandit>=1.8.3",
     "safety>=3.3.1",
@@ -149,4 +161,3 @@ exclude_lines = [
     "raise NotImplementedError",
     "return NotImplemented"
 ]
-
